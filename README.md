@@ -129,7 +129,7 @@ permalink: /
 
 ## 关注我
 
-- **龍德明宇知乎专栏**：[负主体性专栏](https://www.zhihu.com/column/c_2031839416117884063)
+- **龍德明宇知乎专栏**：[负主体性专栏](https://www.zhihu.com/column/c_2031839416117884063) ⭐ 主阵地
 - **龍德明宇CSDN**：[AI存在论专栏](https://longdemingyu.blog.csdn.net/category_13181937.html?orderBy=1)
 - **龍德明宇微信公众号**：[负主体性专栏](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzIxOTEyNDM0Mg==&action=getalbum&album_id=4481694418223251456)
 - **龍德明宇微博**：[负主体性专栏](https://m.weibo.cn/c/wbox?id=wqh75bb2ni&appName=%E6%96%87%E7%AB%A0%E4%B8%93%E6%A0%8F&appIcon=&topNavMode=0&cid=4648290674546243&click_from=share)
