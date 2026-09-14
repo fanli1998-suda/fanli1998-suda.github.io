@@ -127,7 +127,7 @@ permalink: /
 
 ---
 
-## 关注我
+## 关注龍德明宇，读点AI哲学
 
 - **龍德明宇知乎专栏**：[负主体性专栏](https://www.zhihu.com/column/c_2031839416117884063) ⭐ 主阵地 · [专栏导读](https://zhuanlan.zhihu.com/p/2044550685753180494)
 - **龍德明宇CSDN**：[AI存在论专栏](https://longdemingyu.blog.csdn.net/category_13181937.html?orderBy=1) · [专栏导读](https://longdemingyu.blog.csdn.net/article/details/164109968)
