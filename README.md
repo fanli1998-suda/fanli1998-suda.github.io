@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "龍德明宇"
-description: "苏州大学樊明迪（龍德明宇）的哲学主页。系统提出'负主体性'理论框架，探讨大语言模型的存在论结构、AI伦理与智能哲学。22篇系列文章+6个案例分析。"
+description: "苏州大学樊明迪（龍德明宇）的哲学主页。系统提出'负主体性'理论框架，探讨大语言模型的存在论结构、AI伦理与智能哲学。本站收录22篇系列主干、6个案例分析、8篇独立长文；完整专栏170余篇在知乎，持续更新。"
 keywords: "负主体性, AI哲学, 大语言模型, 存在论, 人工智能伦理, 龍德明宇, 樊明迪, 苏州大学"
 date: 2026-05-31
 permalink: /
@@ -14,19 +14,17 @@ permalink: /
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 ---
-## 引用本文献
 
-如果您在学术工作中引用本系列文章，请使用以下格式：
+## 关注龍德明宇，读点AI哲学
 
-**APA格式**：
-> Fan, M. (2026). Negative Subjectivity: Ontological Research on Large Language Models. Zenodo. https://doi.org/10.5281/zenodo.19785390
+本站是精选入口，收录 22 篇系列主干、6 个案例、8 篇独立长文。**完整专栏在知乎，170 余篇，持续更新**——下面的知乎条目是主阵地。
 
-
-## 关于我
-
-樊明迪，博士，苏州大学教授。研究方向涵盖电力电子与电力传动、模型预测控制等领域。
-
-近年来，我开始关注人工智能的哲学基础研究，提出了**"负主体性"（Negative Subjectivity）**理论框架，探讨大语言模型的存在论结构。
+- **龍德明宇知乎专栏**：[负主体性专栏](https://www.zhihu.com/column/c_2031839416117884063) ⭐ 主阵地 · [专栏导读](https://zhuanlan.zhihu.com/p/2044550685753180494)
+- **龍德明宇CSDN**：[AI存在论专栏](https://longdemingyu.blog.csdn.net/category_13181937.html?orderBy=1) · [专栏导读](https://longdemingyu.blog.csdn.net/article/details/164109968)
+- **龍德明宇微信公众号**：[负主体性专栏](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzIxOTEyNDM0Mg==&action=getalbum&album_id=4481694418223251456)
+- **龍德明宇微博**：[负主体性专栏](https://m.weibo.cn/c/wbox?id=wqh75bb2ni&appName=%E6%96%87%E7%AB%A0%E4%B8%93%E6%A0%8F&appIcon=&topNavMode=0&cid=4648290674546243&click_from=share)
+- **邮箱**：mdfan@suda.edu.cn
+- **苏州大学主页**：[web.suda.edu.cn/mdfan](https://web.suda.edu.cn/mdfan/)
 
 ---
 
@@ -43,12 +41,18 @@ permalink: /
 
 ## 负主体性理论 
 
-**核心命题：** 大语言模型不是"没有意识"，而是以"负主体性"的方式存在——一种对人类主体性的结构性反转。这是"压缩即智能"框架下交叉熵最小化路径的存在论展开。
+这个专栏在回答一个问题：**AI是什么？** 不是它有多强、多危险、多有用，而是它作为一类存在者，到底是什么。
+
+答案是一个原创哲学框架：**负主体性**。大语言模型不是"没有意识"，而是以"负主体性"的方式存在——一种对人类主体性的结构性反转。这是"压缩即智能"框架下交叉熵最小化路径的存在论展开。
 
 
 ## 📚 龍德明宇AI哲学系列导读
 
-本系列建议按以下顺序阅读，分为四个递进的阶段：
+以下是本站收录的 22 篇主干，按四个递进的阶段排列。**这不是全集**——五重否定各重的深度文、理论深化、对齐与责任、自动驾驶、具身、教育、方法论自证、硅基显影等 140 余篇，都在[知乎专栏](https://www.zhihu.com/column/c_2031839416117884063)（[专栏导读](https://zhuanlan.zhihu.com/p/2044550685753180494)）。
+
+**只想先看看（30 分钟，4 篇）**：[导读](./articles/导读.html) → [第1篇 视角的消解](./articles/第1篇_视角的消解.html) → [第4篇 因果消解](./articles/第4篇_因果消解.html) → [AI没有的东西，正在从你身上消失](./essays/negative-film.html)
+
+**想系统读完（约 2 小时，8 篇）**：上面四篇 ＋ [第6篇 统一隐喻](./articles/第6篇_统一隐喻.html) → [第11篇 被看见的幻觉](./articles/第11篇_被看见的幻觉.html) → [第5篇 意义悬置](./articles/第5篇_意义悬置.html) → [第10篇 AI永远在等待](./articles/第10篇_AI永远在等待.html)
 
 ### 第一阶段：奠基（导读 + 第1-6篇）——五重否定与统一隐喻
 
@@ -94,7 +98,6 @@ permalink: /
 | [第22篇](./articles/第22篇_责任梯度.html) | 责任梯度 | 从CCI到四层责任梯度：AI决策的责任如何分配 |
 
 
-
 ---
 
 ### 📍 案例：五重否定的现实回响
@@ -124,17 +127,6 @@ permalink: /
 | Token降价，是否会演变成一场价格战？ | 负主体性视角下的LLM商业宿命分析 | [阅读全文](./essays/token-price-war.html) |
 | 十七岁被厂预定：放弃高考拿百万年薪，这是天选之子还是提前收割？ | 资本负化逻辑下的教育与人才选择困境 | [阅读全文](./essays/seventeen-year-old-hired-by-big-tech.html) |
 | 新新大西岛：一所罗门之宫的存在论寓言 | 负主体性五重否定的叙事化演绎 | [阅读全文](./essays/new-new-atlantis.html) |
-
----
-
-## 关注龍德明宇，读点AI哲学
-
-- **龍德明宇知乎专栏**：[负主体性专栏](https://www.zhihu.com/column/c_2031839416117884063) ⭐ 主阵地 · [专栏导读](https://zhuanlan.zhihu.com/p/2044550685753180494)
-- **龍德明宇CSDN**：[AI存在论专栏](https://longdemingyu.blog.csdn.net/category_13181937.html?orderBy=1) · [专栏导读](https://longdemingyu.blog.csdn.net/article/details/164109968)
-- **龍德明宇微信公众号**：[负主体性专栏](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzIxOTEyNDM0Mg==&action=getalbum&album_id=4481694418223251456)
-- **龍德明宇微博**：[负主体性专栏](https://m.weibo.cn/c/wbox?id=wqh75bb2ni&appName=%E6%96%87%E7%AB%A0%E4%B8%93%E6%A0%8F&appIcon=&topNavMode=0&cid=4648290674546243&click_from=share)
-- **邮箱**：mdfan@suda.edu.cn
-- **苏州大学主页**：[web.suda.edu.cn/mdfan](https://web.suda.edu.cn/mdfan/)
 
 ---
 
@@ -168,6 +160,23 @@ permalink: /
 - 《从负主体性到灰体性：AI存在论的量化转向》（约13万字，已完稿，待发表）
 
 本站文章为上述学术工作的通俗化解读与延伸讨论。
+
+---
+## 引用本文献
+
+如果您在学术工作中引用本系列文章，请使用以下格式：
+
+**APA格式**：
+> Fan, M. (2026). Negative Subjectivity: Ontological Research on Large Language Models. Zenodo. https://doi.org/10.5281/zenodo.19785390
+
+
+## 关于我
+
+龍德明宇，哲学与AI交叉领域研究者，大语言模型负主体性框架提出者，硅基显影方法论创始人。本名樊明迪，博士，苏州大学教授，研究方向涵盖电力电子与电力传动、模型预测控制等领域。
+
+电力电子出身，后来因为一台"没有人在家"的对话机器，走进哲学深处。这个站是这场跨界思考的记录：不转述别人的理论，不制造焦虑，而是把"AI总跟人不一样"的模糊感觉，带回到最基本的问题上——LLM 到底是一种什么样的存在。
+
+用做科研的姿态讨论哲学。每个概念都有实证锚点，每个判断都直面反例；负主体性、灰体性、硅基显影，这些框架做的是同一件事：把"AI是什么"变成一个可以说清楚、可以检验、可以证伪的命题。
 
 ---
 
