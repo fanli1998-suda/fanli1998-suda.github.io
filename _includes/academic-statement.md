@@ -8,6 +8,7 @@
 > - 英文预印本：*Why Capital Chooses LLMs: Negative Subjectivity as the Ontological Foundation of LLM Hegemony* (PhilArchive, 2026)
 > - 英文预印本：*Compression Strategy Spectrum: A Quantitative Framework for Ontological Positions* (PhilArchive, 2026)
 > - 英文预印本：*World Models: When AI Moves from "Seeing" to "Doing" — A Causal Inquiry from the Perspective of Negative Subjectivity* (PhilArchive, 2026)
+> - 英文预印本：*World Models Are Verbs, Not Nouns: Against the Component View of World Modeling* (MINWMA-3, PhilArchive, 2026)
 > - 英文预印本：*The Compressive Power of the Fivefold Negation of Negative Subjectivity: Structural Mapping from Large Language Models to Institutions and Capital* (PhilArchive, 2026)
 > - 责任鸿沟系列：*代价的肉身——为什么人工智能无法跨越"责任鸿沟"* (哲学社会科学预印本平台, 2026), DOI: 10.12451/202605.00073
 > - 责任鸿沟系列：*The Flesh of Cost: Why Artificial Intelligence Cannot Bridge the "Responsibility Gap"* (PhilArchive, 2026)
